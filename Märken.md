@@ -5,7 +5,7 @@ Man kan via stg-skojjt föra bok över vilka delar av märken som en scout tagit
 1. Först måste märket finnas registerat och definierat. Ett märke har scoutmoment och administrativa moment.
    Detta görs lämpligen av adminstratören, eller i samspråk med denne
 2. Sen måste märket registeras på en avdelning där scouten är medlem. För ledare finns den extra avdelningen
-   "Övriga märken" På närvaro-sidan som listar alla avdelningar, kan man välja vilka märken som är intressanta
+   "Övriga märken". På närvaro-sidan som listar alla avdelningar, kan man välja vilka märken som är intressanta
    för en avdelning denna termin.
 3. För att spara avklarade moment, skall man sedan trycka på knappen för resp. märke på raden med närvaro
    för avdelning. Man får då upp en lista med scouter och moment liknande vad man har för närvaro.
