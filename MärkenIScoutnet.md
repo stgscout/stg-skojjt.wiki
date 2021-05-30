@@ -8,7 +8,7 @@ Detta sker via fliken "Märken" enligt bild nedan:
 
 ### Skeppare
 
-Skeppare är inte vanliga märken, och behöver därför registeras genom 
+Skeppare är inte vanliga märken, och behöver därför registeras genom
 CV-delen under `Loggbok`:
 
 ![loggbok](img/marken-scoutnet-cv.png)

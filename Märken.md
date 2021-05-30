@@ -8,7 +8,8 @@ Man kan via stg-skojjt föra bok över vilka delar av märken som en scout tagit
 
 1. Först måste märket finnas registerat och definierat.
    Ett märke har scoutmoment och administrativa moment.
-   Detta görs lämpligen av adminstratören, eller i samspråk med denne.
+   Detta görs av administratören eller andra personer som fått rollen
+   kåradministratör i Skojjt.
    Kårens märken hittar du genom att på första sidan
 
    ![start-bild](img/marken-start.png)
@@ -18,15 +19,15 @@ Man kan via stg-skojjt föra bok över vilka delar av märken som en scout tagit
    ![kår-bild](img/marken-kar.png)
 
    där du kan se momenten genom att klicka på `Visa`.
-   Man kan också ändra på i märkestexten eller lägga till märken, efter diskussion med admin.
-2. Sen måste märket registeras på en avdelning och termin där scouten är medlem.
+   Kåradmin kan också ändra på i märkestexten eller lägga till märken.
+2. Nästa steg är att märket registeras på en avdelning och termin där scouten är medlem.
    På närvaro-sidan som listar alla avdelningar, kan man välja vilka märken som avdelningen skall jobba på denna termin:
    ![avdelnings-val](img/marken-avdelningar.png)
 
    Ledare på en avdelning (läs om hur man
    registrerar ledare [här](https://github.com/Scouterna/skojjt/wiki/Hur-man-rapporterar-närvaro-som-avdelningsledare))
    finns ej med på listan över personer på en avdelning för ett visst märke.
-   För ledare finns istället den extra avdelningen `"Övriga märken"` där de kan registreras.
+   För ledare i Sjöscoutkåren S:t Göran, finns istället den extra avdelningen `"Övriga märken"` där de kan registreras.
    Notera att de måste registreras att **inte** vara ledare på denna avdelning.
 3. För att spara avklarade moment, skall man sedan trycka på knappen för resp. märke på raden med närvaro
    för avdelning. Man får då upp en lista med scouter och moment liknande vad man har för närvaro.
@@ -57,14 +58,14 @@ Man kan via stg-skojjt föra bok över vilka delar av märken som en scout tagit
 
 ### Godkänna administrativa delar av märken
 
-När scouten är klara med alla "scoutdelar" av ett märke och dessa sparats, kan man öppna börja fylla i de administrativa
-delarna. De är åtminstone två:
+När scouten är klara med alla "scoutdelar" av ett märke och dessa sparats, kan man (efter omladdning av sidan)'
+börja fylla i de administrativa delarna. De är åtminstone två:
 
 1. att märket är utlämnat
-2. att märket är [registrerat i Scoutnet](MärkenIScoutnet.md) och upplagt på hemsidan (kontakta sekreterare@stgscout.se).
+2. att märket är [registrerat i Scoutnet](MärkenIScoutnet.md)
 
 men för skepparbehörigheter är det också att
-en skeppare godkänt, att styrelsen godkänt och att uppgifterna kommit upp på hemsidan.
+en skeppare godkänt, att styrelsen godkänt (B-skeppare och uppåt) samt att uppgifterna kommit upp på hemsidan.
 Det sistnämnda sker genom att styrelsen kontaktar sekreteraren.
 
 Då alla administrativa delar är klara räknas märket som helt klart och i sammanställningen av
@@ -78,11 +79,11 @@ Detta kan fås upp genom att gå till första sidan och trycka på knappen Märk
 Det finns inget sätt att ändra godkända moment utan att fråga admin, som i sin tur måste gå in i databasen och ändra vilket är
 svårt och endast en sista utväg.
 
-Man kan inte minska antalet moment i ett märke, men det kan läggas till nya. Detta påverkar inte de som är helt godkända, men påverkar alla andra
-som måste klara det tillagdga momentet för att klara märket.
+Man kan inte minska antalet moment i ett märke, men det kan läggas till nya. Detta påverkar inte antalet helt godkända i kåren,
+men det dyker upp ett nytt moment hos alla inklusive de som klarat märket tidigare.
 
-### Kända brister
+### Kända begränsningar
 
-1. En del sidor uppdateras inte efter att man godkänt moment. De kan då behöva laddas om.
+1. En del sidor uppdateras bara partiellt efter att man godkänt moment. Det dyker upp en skylt som säger att sidan bör laddas om.
 
 
