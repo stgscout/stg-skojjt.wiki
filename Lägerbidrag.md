@@ -27,8 +27,11 @@ dokumentet att få fler sidor så att alla kommer med.
 
 Man kan också trycka på knappen lägerbidrag på högre nivå, men då
 kommer alla aktiviteter under dessa dagar med, så det är risk att aktiviteter från olika avdelningar blandas ihop.
+För ett läger med flera avdelningar, kan det dock vara till hjälp.
 
 Word-dokumentet skickas sedan till bidrag@stgscout.se tillsammans med lägerprogram.
 
 Sedan 2022 ska sen bidragsansvarig sammanställa alla läger två gånger om året i en annan blankett som ordförande skriver under,
 och sen skickas sammanställningen tillsammans med lägerprogrammen in i juni och december.
+
+Notera att årtalet på blanketten inte är uppdaterat. Det är helt OK, eftersom det numera är en intern blankett.
