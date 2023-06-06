@@ -2,12 +2,12 @@
 
 Scoutlägerbidrag är en speciell bidragsform som scouter i Stockholms kommun kan få.
 
-Man måste ha läger i minst 2 och max 7 dagar och man för (2021) 35 kr/dag
+Man måste ha läger i minst 2 och max 7 dagar och man för (2023) 35 kr/dag
 för ungdom i ålder 7-20 år. Dessa pengar kan användas till att
 delfinansiera lägret, men kommer först några veckor efter att ansökan
 godkänts av kommunen.
 
-Skojjt kan hjälpa till att fylla i ansökan för detta bidrag.
+Skojjt kan hjälpa till att fylla i en intern ansökan för detta bidrag.
 
 
 ## Process för lägerbidrag
@@ -28,5 +28,7 @@ dokumentet att få fler sidor så att alla kommer med.
 Man kan också trycka på knappen lägerbidrag på högre nivå, men då
 kommer alla aktiviteter under dessa dagar med, så det är risk att aktiviteter från olika avdelningar blandas ihop.
 
-Word-dokumentet skickas sedan till bidrag@stgscout.se tillsammans med lägerprogram. Bidragsansvarig ser till att ordförande skriver under och att ansökan
-skicka in. Ansökan skall helst vara i PDF-format, så gör gärna en konvertering, om ni har möjlighet.
+Word-dokumentet skickas sedan till bidrag@stgscout.se tillsammans med lägerprogram.
+
+Sedan 2022 ska sen bidragsansvarig sammanställa alla läger två gånger om året i en annan blankett som ordförande skriver under,
+och sen skickas sammanställningen tillsammans med lägerprogrammen in i juni och december.
